@@ -3,7 +3,7 @@ Fractional occupation calculations are standard procedures in many quantum calcu
 
 An instruction on how to preform fractional occupation with the open-source NWCHEM software can be seen in the following [link](https://nwchemgit.github.io/Density-Functional-Theory-for-Molecules.html#fon-calculations-with-fractional-numbers-of-electrons). And a minimal example script with PySCF is shown in FON_EXAMPLE_PYSCF.py with the output in FON_EXAMPLE_PYSCF.out.
 
-An example 
+An example input and output of the Q-Chem is given in FON_EXAMPLE_QCHEM.in and FON_EXAMPLE_QCHEM.out
 
 # Linear Interpolation (LI) construction
 The LI construction script is given in LI_CONSTRUCTION.py script. The script take as an input 3 types of Q-CHEM scratch binary files. 53.0 - coefficiant matrix (C). 54.0 - density matrix (P) and 340.0 - overlap matrix (S). In addition, it takes an omega value for the ensemble weight.
