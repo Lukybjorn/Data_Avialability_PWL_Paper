@@ -33,3 +33,7 @@ $ python DC_DFT_CONSTRUCTION.py C_FON_HF P_FON_HF S
 $ cp output_file_coef SCR_DIRECTORY/53.0
 ```
 DC_DFT_CONSTRUCTION.py is also given.
+
+
+# Energy values Of the end-points of all relevent calculations
+All relevent energy values of the end-points are presented in the directory "Energy_Values".
