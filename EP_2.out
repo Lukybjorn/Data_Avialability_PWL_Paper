@@ -1,0 +1,719 @@
+                 NEVO's nl_frac_elec #3537
+                  Welcome to Q-Chem
+     A Quantum Leap Into The Future Of Chemistry
+
+
+ Q-Chem 6.2 (devel), Q-Chem, Inc., Pleasanton, CA (2024)
+
+ E. Epifanovsky,  A. T. B. Gilbert,  Xintian Feng,  Joonho Lee,  Yuezhi Mao,  
+ N. Mardirossian,  P. Pokhilko,  A. White,  M. Wormit,  M. P. Coons,  
+ A. L. Dempwolff,  Zhengting Gan,  D. Hait,  P. R. Horn,  L. D. Jacobson,  
+ I. Kaliman,  J. Kussmann,  A. W. Lange,  Ka Un Lao,  D. S. Levine,  Jie Liu,  
+ S. C. McKenzie,  A. F. Morrison,  K. D. Nanda,  F. Plasser,  D. R. Rehn,  
+ M. L. Vidal,  Zhi-Qiang You,  Ying Zhu,  Huseyin Aksu,  B. Alam,  
+ B. Albrecht,  A. Aldossary,  E. Alguire,  J. H. Andersen,  
+ J. E. Arias-Martinez,  V. Athavale,  D. Barton,  K. Begam,  A. Behn,  
+ N. Bellonzi,  Y. A. Bernard,  E. J. Berquist,  H. Burton,  A. Carreras,  
+ K. Carter-Fenk,  Mathew Chow,  Romit Chakraborty,  Chandrima Chakravarty,  
+ Junhan Chen,  A. D. Chien,  K. D. Closser,  V. Cofer-Shabica,  L. Cunha,  
+ S. Dasgupta,  Jia Deng,  Joseph Dickinson,  M. de Wergifosse,  
+ M. Diedenhofen,  Hainam Do,  Wenjie Dou,  S. Ehlert,  Po-Tung Fang,  
+ S. Fatehi,  Qingguo Feng,  Jonathan Fetherolf,  T. Friedhoff,  
+ Thomas Froitzheim,  Sarai Folkestad,  B. Ganoe,  J. Gayvert,  Qinghui Ge,  
+ G. Gidofalvi,  M. Gimferrer,  M. Goldey,  Montgomery Gray,  J. Gomes,  
+ C. Gonzalez-Espinoza,  S. Gulania,  A. Gunina,  J. A. Gyamfi,  
+ M. W. D. Hanson-Heine,  P. H. P. Harbach,  A. W. Hauser,  M. F. Herbst,  
+ M. Hernandez Vera,  M. Hodecker,  Z. C. Holden,  S. Houck,  Xunkun Huang,  
+ Kerwin Hui,  B. C. Huynh,  K. Ikeda,  M. Ivanov,  Nayanthara K. Jayadev,  
+ Hyunjun Ji,  Zuxin Jin,  Hanjie Jiang,  Subrata Jana,  B. Kaduk,  
+ S. Kaehler,  R. Kang,  K. Khistyaev,  Jaehoon Kim,  Yongbin Kim,  
+ P. Klunzinger,  Z. Koczor-Benda,  Joong Hoon Koh,  D. Kosenkov,  
+ Saikiran Kotaru,  L. Koulias,  T. Kowalczyk,  C. M. Krauter,  K. Kue,  
+ A. Kunitsa,  T. Kus,  A. Landau,  K. V. Lawler,  D. Lefrancois,  S. Lehtola,  
+ Rain Li,  Shaozhi Li,  Tao E. Li,  Yi-Pei Li,  Jiashu Liang,  M. Liebenthal,  
+ Hung-Hsuan Lin,  You-Sheng Lin,  Fenglai Liu,  Kuan-Yu Liu,  Xiao Liu,  
+ M. Loipersberger,  A. Luenser,  C. Malbon,  Aniket Mandal,  Manisha,  
+ A. Manjanath,  P. Manohar,  E. Mansoor,  S. F. Manzer,  Shan-Ping Mao,  
+ A. V. Marenich,  T. Markovich,  S. Mason,  F. Matz,  S. A. Maurer,  
+ Samuel May,  Alexandra McIsaac,  P. F. McLaughlin,  M. F. S. J. Menger,  
+ J.-M. Mewes,  S. A. Mewes,  P. Morgante,  Mohammad Mostafanejad,  
+ Madhubani Mukherjee,  J. W. Mullinax,  Quyen Nguyen,  Avik Kumar Ojha,  
+ K. J. Oosterbaan,  Eno Paenurk,  Xiaoliang Pan,  G. Paran,  V. Parravicini,  
+ Alexander C. Paul,  Suranjan K. Paul,  F. Pavosevic,  Zheng Pei,  S. Prager,  
+ E. I. Proynov,  E. Ramos,  B. Rana,  A. E. Rask,  A. Rettig,  R. M. Richard,  
+ F. Rob,  E. Rossomme,  T. Scheele,  M. Scheurer,  M. Schneider,  
+ P. E. Schneider,  Tim K. Schramm,  N. Sergueev,  S. M. Sharada,  
+ Hengyuan Shen,  W. Skomorowski,  D. W. Small,  C. J. Stein,  
+ Alistair J. Sterling,  Yingli Su,  Yu-Chuan Su,  E. J. Sundstrom,  
+ J. Talbot,  Zhen Tao,  J. Thirman,  Hung-Yi Tsai,  T. Tsuchimochi,  
+ N. M. Tubman,  C. Utku,  S. P. Veccham,  O. Vydrov,  Rahel Weiss,  
+ J. Wenzel,  Jonathan Wong,  J. Witte,  H. Wu,  Yanze Wu,  A. Yamada,  
+ Chou-Hsun Yang,  Kun Yao,  S. Yeganeh,  S. R. Yost,  Qi Yu,  A. Zech,  
+ F. Zeller,  Chongxiao Zhao,  Igor Ying Zhang,  Xing Zhang,  Yu Zhang,  
+ D. Zuev,  A. Aspuru-Guzik,  A. T. Bell,  N. A. Besley,  K. B. Bravaya,  
+ B. R. Brooks,  D. Casanova,  Jeng-Da Chai,  Hsing-Ta Chen,  S. Coriani,  
+ C. J. Cramer,  A. E. DePrince, III,  R. A. DiStasio Jr.,  A. Dreuw,  
+ B. D. Dunietz,  T. R. Furlani,  W. A. Goddard III,  S. Grimme,  
+ S. Hammes-Schiffer,  T. Head-Gordon,  W. J. Hehre,  Chao-Ping Hsu,  
+ T.-C. Jagau,  Yousung Jung,  A. Klamt,  Jing Kong,  D. S. Lambrecht,  
+ Xiangyuan Li,  WanZhen Liang,  N. J. Mayhall,  C. W. McCurdy,  J. B. Neaton,  
+ T. Neudecker,  C. Ochsenfeld,  J. A. Parkhill,  R. Peverati,  
+ V. A. Rassolov,  Haisheng Ren,  Yihan Shao,  L. V. Slipchenko,  
+ R. P. Steele,  J. E. Subotnik,  A. J. W. Thom,  A. Tkatchenko,  
+ D. G. Truhlar,  T. Van Voorhis,  Fan Wang,  T. A. Wesolowski,  K. B. Whaley,  
+ H. L. Woodcock III,  P. M. Zimmerman,  S. Faraji,  P. M. W. Gill,  
+ M. Head-Gordon,  J. M. Herbert,  A. I. Krylov
+
+ Contributors to earlier versions of Q-Chem not listed above: 
+ R. D. Adamson,  B. Austin,  R. Baer,  J. Baker,  G. J. O. Beran,  
+ K. Brandhorst,  S. T. Brown,  E. F. C. Byrd,  Arup K. Chakraborty,  
+ G. K. L. Chan,  Chun-Min Chang,  Yunqing Chen,  C.-L. Cheng,  
+ Siu Hung Chien,  D. M. Chipman,  D. L. Crittenden,  H. Dachsel,  
+ R. J. Doerksen,  A. D. Dutoi,  R. G. Edgar,  J. Fosso-Tande,  
+ L. Fusti-Molnar,  D. Ghosh,  A. Ghysels,  A. Golubeva-Zadorozhnaya,  
+ J. Gonthier,  M. S. Gordon,  S. R. Gwaltney,  G. Hawkins,  J. E. Herr,  
+ A. Heyden,  S. Hirata,  E. G. Hohenstein,  G. Kedziora,  F. J. Keil,  
+ C. Kelley,  Jihan Kim,  R. A. King,  R. Z. Khaliullin,  P. P. Korambath,  
+ W. Kurlancheek,  A. Laurent,  A. M. Lee,  M. S. Lee,  S. V. Levchenko,  
+ Ching Yeh Lin,  D. Liotard,  E. Livshits,  R. C. Lochan,  I. Lotan,  
+ L. A. Martinez-Martinez,  P. E. Maslen,  N. Nair,  D. P. O'Neill,  
+ D. Neuhauser,  E. Neuscamman,  C. M. Oana,  R. Olivares-Amaya,  R. Olson,  
+ T. M. Perrine,  B. Peters,  P. A. Pieniazek,  A. Prociuk,  Y. M. Rhee,  
+ J. Ritchie,  M. A. Rohrdanz,  E. Rosta,  N. J. Russ,  H. F. Schaefer III,  
+ M. W. Schmidt,  N. E. Schultz,  S. Sharma,  N. Shenvi,  C. D. Sherrill,  
+ A. C. Simmonett,  A. Sodt,  T. Stein,  D. Stuck,  K. S. Thanthiriwatte,  
+ V. Vanovschi,  L. Vogt,  Tao Wang,  A. Warshel,  M. A. Watson,  
+ C. F. Williams,  Q. Wu,  X. Xu,  Jun Yang,  W. Zhang,  Yan Zhao
+
+   Please cite Q-Chem as follows:
+  "Software for the frontiers of quantum chemistry:
+   An overview of developments in the Q-Chem 5 package"
+   J. Chem. Phys. 155, 084801 (2021)
+   https://doi.org/10.1063/5.0055522 (open access)
+
+ Q-Chem 6.2.2 for Intel X86 EM64T Linux
+
+ Parts of Q-Chem use Armadillo 12.8.2 (Cortisol Injector).
+ http://arma.sourceforge.net/
+
+ Q-Chem begins on Thu Oct  9 11:19:43 2025  
+
+ Host: curie48
+0
+
+     Scratch files written to /home/scr/nevol/endpoint_B_14104241.scr//
+ Processing $rem in /home/data/nevol/qchem_brach_nl_frac_elec/config/preferences:
+ Processing $rem in /usr/people/tamars/nevol/.qchemrc:
+
+ Checking the input file for inconsistencies... 	...done.
+
+--------------------------------------------------------------
+User input:
+--------------------------------------------------------------
+$comment
+This is a LCDM Partial Charge calculation for Li (s=0.5 -> s=1.5)
+HF
+$end
+
+$molecule
+0 4
+Li 0 0 0
+$end
+
+$rem
+! GENERAL
+JOBTYPE                 sp
+METHOD                  HF
+BASIS                   GEN ! aug-pcseg-4
+SCF_ALGORITHM           diis
+SCF_CONVERGENCE         9
+UNRESTRICTED            true
+POINT_GROUP_SYMMETRY    false
+PURECART                11111
+THRESH                  14
+S2THRESH                16
+MAX_SCF_CYCLES          200
+XC_GRID                 000100001202 ! xfine
+MEM_TOTAL               25000
+SCF_GUESS               read
+
+INTERNAL_STABILITY      true
+
+! FOR ANALYTICS
+SCF_PRINT               1
+SCF_FINAL_PRINT         3
+PRINT_ORBITALS          true
+PRINT_GENERAL_BASIS     true
+ORBITAL_ENERGY_PREC     2 !for orbital energy up to 10 digit of precision
+
+$end
+
+$basis
+Li     0
+S   12   1.00
+      0.884669D+05           0.125450D-04
+      0.132495D+05           0.975394D-04
+      0.301504D+04           0.513045D-03
+      0.854032D+03           0.216538D-02
+      0.278704D+03           0.786351D-02
+      0.100686D+03           0.253659D-01
+      0.394087D+02           0.719619D-01
+      0.164879D+02           0.181504D+00
+      0.734787D+01           0.348588D+00
+      0.359135D+01           0.532900D+00
+      0.195301D+01           0.500000D+00
+      0.101030D+01           0.770000D+00
+S   4   1.00
+      0.377262D+02           0.102727D-02
+      0.778069D+01           0.171265D-01
+      0.195505D+01           0.158407D+00
+      0.481626D+00           0.500000D+00
+S   1   1.00
+      0.229140D+00           1.0000000
+S   1   1.00
+      0.932706D-01           1.0000000
+S   1   1.00
+      0.417901D-01           1.0000000
+S   1   1.00
+      0.179044D-01           1.0000000
+S   1   1.00
+      0.706550D-02           1.0000000
+P   5   1.00
+      0.291378D+02           0.174429D-02
+      0.677082D+01           0.135730D-01
+      0.197116D+01           0.711501D-01
+      0.653531D+00           0.201363D+00
+      0.258316D+00           0.500000D+00
+P   1   1.00
+      0.105819D+00           1.0000000
+P   1   1.00
+      0.431498D-01           1.0000000
+P   1   1.00
+      0.165491D-01           1.0000000
+P   1   1.00
+      0.589490D-02           1.0000000
+D   1   1.00
+      0.175000D+01           1.0000000
+D   1   1.00
+      0.300000D+00           1.0000000
+D   1   1.00
+      0.110000D+00           1.0000000
+D   1   1.00
+      0.176850D-01           1.0000000
+F   1   1.00
+      0.500000D+00           1.0000000
+F   1   1.00
+      0.200000D+00           1.0000000
+F   1   1.00
+      0.235790D-01           1.0000000
+G   1   1.00
+      0.550000D+00           1.0000000
+G   1   1.00
+      0.294740D-01           1.0000000
+****
+$end
+--------------------------------------------------------------
+ ----------------------------------------------------------------
+             Standard Nuclear Orientation (Angstroms)
+    I     Atom           X                Y                Z
+ ----------------------------------------------------------------
+    1      Li      0.0000000000     0.0000000000     0.0000000000
+ ----------------------------------------------------------------
+ Nuclear Repulsion Energy =           0.00000000 hartrees
+ There are        3 alpha and        0 beta electrons
+ Requested basis set is non-standard
+ Basis set in general basis input format:
+-----------------------------------------------------------------------
+$basis
+Li   0
+S    12    1.000000
+   8.84669000E+04    1.25450000E-05 
+   1.32495000E+04    9.75394000E-05 
+   3.01504000E+03    5.13045000E-04 
+   8.54032000E+02    2.16538000E-03 
+   2.78704000E+02    7.86351000E-03 
+   1.00686000E+02    2.53659000E-02 
+   3.94087000E+01    7.19619000E-02 
+   1.64879000E+01    1.81504000E-01 
+   7.34787000E+00    3.48588000E-01 
+   3.59135000E+00    5.32900000E-01 
+   1.95301000E+00    5.00000000E-01 
+   1.01030000E+00    7.70000000E-01 
+S    4    1.000000
+   3.77262000E+01    1.02727000E-03 
+   7.78069000E+00    1.71265000E-02 
+   1.95505000E+00    1.58407000E-01 
+   4.81626000E-01    5.00000000E-01 
+S    1    1.000000
+   2.29140000E-01    1.00000000E+00 
+S    1    1.000000
+   9.32706000E-02    1.00000000E+00 
+S    1    1.000000
+   4.17901000E-02    1.00000000E+00 
+S    1    1.000000
+   1.79044000E-02    1.00000000E+00 
+S    1    1.000000
+   7.06550000E-03    1.00000000E+00 
+P    5    1.000000
+   2.91378000E+01    1.74429000E-03 
+   6.77082000E+00    1.35730000E-02 
+   1.97116000E+00    7.11501000E-02 
+   6.53531000E-01    2.01363000E-01 
+   2.58316000E-01    5.00000000E-01 
+P    1    1.000000
+   1.05819000E-01    1.00000000E+00 
+P    1    1.000000
+   4.31498000E-02    1.00000000E+00 
+P    1    1.000000
+   1.65491000E-02    1.00000000E+00 
+P    1    1.000000
+   5.89490000E-03    1.00000000E+00 
+D    1    1.000000
+   1.75000000E+00    1.00000000E+00 
+D    1    1.000000
+   3.00000000E-01    1.00000000E+00 
+D    1    1.000000
+   1.10000000E-01    1.00000000E+00 
+D    1    1.000000
+   1.76850000E-02    1.00000000E+00 
+F    1    1.000000
+   5.00000000E-01    1.00000000E+00 
+F    1    1.000000
+   2.00000000E-01    1.00000000E+00 
+F    1    1.000000
+   2.35790000E-02    1.00000000E+00 
+G    1    1.000000
+   5.50000000E-01    1.00000000E+00 
+G    1    1.000000
+   2.94740000E-02    1.00000000E+00 
+****
+$end
+-----------------------------------------------------------------------
+ There are 21 shells and 81 basis functions
+
+ Total QAlloc Memory Limit  25000 MB
+ Mega-Array Size       188 MB
+ MEM_STATIC part       192 MB
+
+ A cutoff of  1.0D-16 yielded    231 shell pairs
+ There are      3511 function pairs (      6091 Cartesian)
+ Smallest overlap matrix eigenvalue = 3.49E-03
+
+ Scale SEOQF with 1.000000e-02/1.000000e-02/1.000000e-02
+
+ Standard Electronic Orientation quadrupole field applied
+ Guess MOs from SCF MO coefficient file
+
+ -----------------------------------------------------------------------
+  General SCF calculation program by
+  Eric Jon Sundstrom, Paul Horn, Yuezhi Mao, Dmitri Zuev, Alec White,
+  David Stuck, Shaama M.S., Shane Yost, Joonho Lee, David Small,
+  Daniel Levine, Susi Lehtola, Hugh Burton, Evgeny Epifanovsky,
+  Bang C. Huynh
+ -----------------------------------------------------------------------
+ Hartree-Fock
+Running Object-Oriented UKS (UHF)
+ using 12 threads for integral computing
+ -------------------------------------------------------
+ OpenMP Integral computing Module                
+ Release: version 1.0, May 2013, Q-Chem Inc. Pittsburgh 
+ -------------------------------------------------------
+We will preform up to 1 macro iterations over saddle points until a stable solution is found
+Energy prior to optimization (guess energy) = -5.050712671340
+Begin Timing: Total SCF Calculation
+Begin Timing: SCF Single Stationary Point Calculation
+begin iterations for algorithm: DIIS         
+the SCF tolerance is set to 1.00e-09
+    1      -5.0507126713      6.49e-03     00000 
+    2      -5.3496387175      9.81e-04     00000 
+    3      -5.3562932446      1.80e-04     00000 
+    4      -5.3568568328      4.19e-05     00000 
+    5      -5.3568904505      3.52e-06     00000 
+    6      -5.3568906891      5.96e-07     00000 
+    7      -5.3568906951      1.12e-07     00000 
+    8      -5.3568906953      1.67e-08     00000 
+    9      -5.3568906953      1.62e-09     00000 
+   10      -5.3568906953      1.98e-10     00000 Convergence criterion met
+Timing for Single Stationary Point: 1.00s (wall), 13.12s (cpu)
+Begin Timing: Stability
+===================================================
+Beginning Test for Internal Stability
+===================================================
+0 degrees of freedom in requested optimization
+generating davidson guess vectors based on koopmans excitations
+    1      2.08e-01     00000 Davidson Iteration
+    2      1.10e-01     00000 Davidson Iteration
+    3      2.49e-02     00000 Davidson Iteration
+    4      6.09e-03     00000 Davidson Iteration
+    5      7.50e-04     00000 Davidson Iteration
+    6      7.93e-05     00000 Davidson Converged
+converged_eigenvalues
+   5.1803e-09
+   5.4566e-09
+Threshold for negative eigenvalues: -1.0e-05
+solution was a local minimum (stable)
+===================================================
+End Test for Internal Stability
+===================================================
+Timing for Internal Stability: 2.00s (wall), 15.36s (cpu)
+Our SCF solution is stable!
+Timing for Total SCF: 3.00s (wall), 29.05s (cpu)
+<S^2> =          3.750000000
+ Alpha HF Exchange     Energy =  -1.38226281984994
+ Beta HF Exchange      Energy =   0.00000000000000
+ Kinetic (alpha)       Energy =   5.38494124865214
+ Kinetic (beta)        Energy =   0.00000000000000
+ Nuclear Attr. (alpha) Energy = -11.85481989612123
+ Nuclear Attr. (beta)  Energy =   0.00000000000000
+ Total Coulomb         Energy =   2.49525077196923
+ Nuclear repulsion Energy =   0.00000000000000
+ SCF   energy =    -5.35689070
+ Total energy =    -5.35689070
+    ==================================================
+              The end of Object-Oriented SCFman       
+    ==================================================
+
+ --------------------------------------------------------------
+
+                    Orbital Energies (a.u.)
+ --------------------------------------------------------------
+
+ Alpha MOs
+ -- Occupied --
+-0.3634480744E+01 -0.3478005629E+00 -0.2616214366E+00
+ -- Virtual --
+ 0.5952053343E-02  0.5952053518E-02  0.1186722478E-01  0.1426824420E-01
+ 0.1941879589E-01  0.1941879623E-01  0.5783600590E-01  0.5783600590E-01
+ 0.5907522001E-01  0.5970291376E-01  0.5970291387E-01  0.6213903053E-01
+ 0.6550837269E-01  0.7470915244E-01  0.7470915263E-01  0.1029011583E+00
+ 0.1029011583E+00  0.1050494862E+00  0.1050494862E+00  0.1064168711E+00
+ 0.1064168712E+00  0.1068767087E+00  0.1591494325E+00  0.1591494325E+00
+ 0.1609872957E+00  0.1609872957E+00  0.1623264208E+00  0.1623264208E+00
+ 0.1631411922E+00  0.1631411922E+00  0.1634147989E+00  0.2174767358E+00
+ 0.2321481168E+00  0.2396644469E+00  0.2396644470E+00  0.3034106848E+00
+ 0.3040285364E+00  0.3040285364E+00  0.3115106205E+00  0.3115106205E+00
+ 0.7276085432E+00  0.7462944568E+00  0.7462944569E+00  0.7560824864E+00
+ 0.7662583309E+00  0.7662583309E+00  0.7742875636E+00  0.7742875636E+00
+ 0.7797483250E+00  0.7797483250E+00  0.7811499474E+00  0.1011138901E+01
+ 0.1011453852E+01  0.1011453852E+01  0.1013576207E+01  0.1013576207E+01
+ 0.2334737490E+01  0.2334737490E+01  0.2348306092E+01  0.2348306092E+01
+ 0.2356430013E+01  0.2356430013E+01  0.2359135265E+01  0.2741109849E+01
+ 0.2741109849E+01  0.2755691337E+01  0.2755691337E+01  0.2766140450E+01
+ 0.2766140450E+01  0.2772421569E+01  0.2772421569E+01  0.2774517105E+01
+ 0.4589540971E+01  0.5100378926E+01  0.5100378926E+01  0.5109401379E+01
+ 0.5109401379E+01  0.5112506904E+01
+ --------------------------------------------------------------
+
+
+                        ALPHA MOLECULAR ORBITAL COEFFICIENTS
+                         1         2         3         4         5         6
+ eigenvalues:         -3.634    -0.348    -0.262     0.006     0.006     0.012
+   1  Li    s        0.96883  -0.20985   0.00000   0.00000   0.00000  -0.02500
+   2  Li    s        0.03628  -0.25645   0.00000   0.00000   0.00000  -0.01357
+   3  Li    s       -0.01001   0.42470  -0.00000   0.00000   0.00000  -0.02013
+   4  Li    s        0.03276   0.50938   0.00000  -0.00000  -0.00000   0.31762
+   5  Li    s       -0.02603   0.33490  -0.00000   0.00000   0.00000  -0.56632
+   6  Li    s        0.01292  -0.03929   0.00000  -0.00000  -0.00000   1.47622
+   7  Li    s       -0.00349   0.01273  -0.00000   0.00000   0.00000  -1.87517
+   8  Li    px      -0.00000  -0.00000   0.00000  -0.17356   0.00000  -0.00000
+   9  Li    py       0.00000   0.00000   0.46291   0.00000  -0.00000   0.00000
+  10  Li    pz       0.00000   0.00000  -0.00000  -0.00000  -0.17356  -0.00000
+  11  Li    px       0.00000   0.00000   0.00000  -0.18210   0.00000  -0.00000
+  12  Li    py      -0.00000   0.00000   0.46398   0.00000  -0.00000  -0.00000
+  13  Li    pz      -0.00000   0.00000  -0.00000  -0.00000  -0.18210   0.00000
+  14  Li    px      -0.00000   0.00000   0.00000  -0.27776   0.00000  -0.00000
+  15  Li    py       0.00000   0.00000   0.21723   0.00000  -0.00000   0.00000
+  16  Li    pz       0.00000   0.00000  -0.00000  -0.00000  -0.27776  -0.00000
+  17  Li    px       0.00000  -0.00000   0.00000  -0.08752   0.00000  -0.00000
+  18  Li    py       0.00000   0.00000   0.00269   0.00000  -0.00000  -0.00000
+  19  Li    pz      -0.00000  -0.00000  -0.00000  -0.00000  -0.08752  -0.00000
+  20  Li    px      -0.00000   0.00000   0.00000  -0.63471   0.00000  -0.00000
+  21  Li    py      -0.00000  -0.00000   0.00152   0.00000  -0.00000   0.00000
+  22  Li    pz       0.00000   0.00000  -0.00000  -0.00000  -0.63471  -0.00000
+  23  Li    d 1      0.00000   0.00000  -0.00000   0.00000   0.00000   0.00000
+  24  Li    d 2     -0.00000  -0.00000   0.00000   0.00000   0.00000  -0.00000
+  25  Li    d 3     -0.00007  -0.00143  -0.00000   0.00000   0.00000  -0.00012
+  26  Li    d 4     -0.00000  -0.00000   0.00000   0.00000  -0.00000  -0.00000
+  27  Li    d 5     -0.00012  -0.00248  -0.00000   0.00000   0.00000  -0.00021
+  28  Li    d 1      0.00000   0.00000   0.00000  -0.00000  -0.00000   0.00000
+  29  Li    d 2     -0.00000  -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  30  Li    d 3     -0.00133  -0.01334   0.00000   0.00000   0.00000  -0.00093
+  31  Li    d 4     -0.00000  -0.00000  -0.00000   0.00000   0.00000  -0.00000
+  32  Li    d 5     -0.00231  -0.02310   0.00000   0.00000   0.00000  -0.00162
+  33  Li    d 1      0.00000   0.00000  -0.00000   0.00000   0.00000   0.00000
+  34  Li    d 2     -0.00000  -0.00000   0.00000   0.00000   0.00000  -0.00000
+  35  Li    d 3     -0.00007  -0.02388  -0.00000   0.00000   0.00000  -0.00114
+  36  Li    d 4     -0.00000  -0.00000   0.00000  -0.00000  -0.00000  -0.00000
+  37  Li    d 5     -0.00012  -0.04136  -0.00000   0.00000   0.00000  -0.00197
+  38  Li    d 1      0.00000   0.00000   0.00000  -0.00000  -0.00000   0.00000
+  39  Li    d 2     -0.00000  -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  40  Li    d 3     -0.00004  -0.00369   0.00000   0.00000   0.00000  -0.01816
+  41  Li    d 4     -0.00000  -0.00000   0.00000   0.00000   0.00000  -0.00000
+  42  Li    d 5     -0.00006  -0.00640   0.00000   0.00000   0.00000  -0.03145
+  43  Li    f 1     -0.00000  -0.00000   0.00005  -0.00000   0.00000  -0.00000
+  44  Li    f 2     -0.00000  -0.00000  -0.00000   0.00000  -0.00000  -0.00000
+  45  Li    f 3     -0.00000  -0.00000   0.00004  -0.00000   0.00000  -0.00000
+  46  Li    f 4     -0.00000   0.00000  -0.00000   0.00000   0.00029   0.00000
+  47  Li    f 5     -0.00000   0.00000   0.00000   0.00012  -0.00000   0.00000
+  48  Li    f 6     -0.00000   0.00000  -0.00000   0.00000   0.00037  -0.00000
+  49  Li    f 7     -0.00000   0.00000   0.00000   0.00045  -0.00000   0.00000
+  50  Li    f 1      0.00000  -0.00000  -0.00171  -0.00000   0.00000   0.00000
+  51  Li    f 2      0.00000   0.00000  -0.00000   0.00000  -0.00000   0.00000
+  52  Li    f 3     -0.00000   0.00000  -0.00133  -0.00000   0.00000   0.00000
+  53  Li    f 4      0.00000   0.00000   0.00000   0.00000   0.00032  -0.00000
+  54  Li    f 5     -0.00000  -0.00000  -0.00000   0.00013  -0.00000  -0.00000
+  55  Li    f 6      0.00000   0.00000   0.00000   0.00000   0.00041   0.00000
+  56  Li    f 7     -0.00000  -0.00000  -0.00000   0.00050  -0.00000  -0.00000
+  57  Li    f 1      0.00000   0.00000  -0.00061   0.00000  -0.00000  -0.00000
+  58  Li    f 2     -0.00000   0.00000  -0.00000  -0.00000   0.00000  -0.00000
+  59  Li    f 3      0.00000   0.00000  -0.00048   0.00000  -0.00000  -0.00000
+  60  Li    f 4     -0.00000   0.00000   0.00000  -0.00000  -0.00682  -0.00000
+  61  Li    f 5     -0.00000  -0.00000  -0.00000  -0.00278   0.00000  -0.00000
+  62  Li    f 6      0.00000  -0.00000   0.00000  -0.00000  -0.00880  -0.00000
+  63  Li    f 7      0.00000   0.00000  -0.00000  -0.01078   0.00000   0.00000
+  64  Li    g 1      0.00000   0.00000   0.00000  -0.00000  -0.00000   0.00000
+  65  Li    g 2     -0.00000  -0.00000   0.00000  -0.00000  -0.00000  -0.00000
+  66  Li    g 3      0.00000   0.00000  -0.00000   0.00000   0.00000   0.00000
+  67  Li    g 4     -0.00000  -0.00000   0.00000  -0.00000  -0.00000  -0.00000
+  68  Li    g 5     -0.00000  -0.00007  -0.00000   0.00000   0.00000  -0.00001
+  69  Li    g 6      0.00000  -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  70  Li    g 7     -0.00000  -0.00011   0.00000   0.00000   0.00000  -0.00001
+  71  Li    g 8      0.00000  -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  72  Li    g 9     -0.00000  -0.00014  -0.00000   0.00000   0.00000  -0.00001
+  73  Li    g 1     -0.00000   0.00000   0.00000   0.00000   0.00000   0.00000
+  74  Li    g 2      0.00000  -0.00000  -0.00000   0.00000   0.00000  -0.00000
+  75  Li    g 3     -0.00000   0.00000   0.00000  -0.00000  -0.00000   0.00000
+  76  Li    g 4      0.00000  -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  77  Li    g 5      0.00000  -0.00004   0.00000   0.00000   0.00000  -0.00023
+  78  Li    g 6     -0.00000  -0.00000   0.00000  -0.00000   0.00000  -0.00000
+  79  Li    g 7      0.00000  -0.00006  -0.00000   0.00000  -0.00000  -0.00035
+  80  Li    g 8      0.00000   0.00000  -0.00000   0.00000  -0.00000  -0.00000
+  81  Li    g 9      0.00000  -0.00008  -0.00000   0.00000   0.00000  -0.00046
+                         7         8
+ eigenvalues:          0.014     0.019
+   1  Li    s       -0.00000  -0.00000
+   2  Li    s       -0.00000  -0.00000
+   3  Li    s       -0.00000  -0.00000
+   4  Li    s        0.00000   0.00000
+   5  Li    s       -0.00000  -0.00000
+   6  Li    s        0.00000   0.00000
+   7  Li    s       -0.00000  -0.00000
+   8  Li    px       0.00000   0.15779
+   9  Li    py       0.02443  -0.00000
+  10  Li    pz      -0.00000   0.00000
+  11  Li    px       0.00000   0.24831
+  12  Li    py       0.07720  -0.00000
+  13  Li    pz      -0.00000   0.00000
+  14  Li    px      -0.00000   0.02018
+  15  Li    py      -0.14023  -0.00000
+  16  Li    pz       0.00000   0.00000
+  17  Li    px       0.00000   0.91417
+  18  Li    py       0.52627  -0.00000
+  19  Li    pz      -0.00000   0.00000
+  20  Li    px      -0.00000  -1.23791
+  21  Li    py      -1.29999   0.00000
+  22  Li    pz       0.00000  -0.00000
+  23  Li    d 1      0.00000  -0.00000
+  24  Li    d 2      0.00000  -0.00000
+  25  Li    d 3     -0.00000  -0.00000
+  26  Li    d 4     -0.00000  -0.00000
+  27  Li    d 5     -0.00000  -0.00000
+  28  Li    d 1      0.00000  -0.00000
+  29  Li    d 2     -0.00000  -0.00000
+  30  Li    d 3     -0.00000  -0.00000
+  31  Li    d 4      0.00000  -0.00000
+  32  Li    d 5     -0.00000  -0.00000
+  33  Li    d 1      0.00000   0.00000
+  34  Li    d 2      0.00000  -0.00000
+  35  Li    d 3     -0.00000  -0.00000
+  36  Li    d 4     -0.00000  -0.00000
+  37  Li    d 5     -0.00000  -0.00000
+  38  Li    d 1     -0.00000  -0.00000
+  39  Li    d 2     -0.00000   0.00000
+  40  Li    d 3     -0.00000  -0.00000
+  41  Li    d 4     -0.00000   0.00000
+  42  Li    d 5     -0.00000  -0.00000
+  43  Li    f 1      0.00003   0.00000
+  44  Li    f 2     -0.00000  -0.00000
+  45  Li    f 3      0.00002   0.00000
+  46  Li    f 4     -0.00000  -0.00000
+  47  Li    f 5      0.00000  -0.00011
+  48  Li    f 6     -0.00000  -0.00000
+  49  Li    f 7      0.00000  -0.00041
+  50  Li    f 1      0.00014   0.00000
+  51  Li    f 2      0.00000  -0.00000
+  52  Li    f 3      0.00010   0.00000
+  53  Li    f 4     -0.00000  -0.00000
+  54  Li    f 5      0.00000  -0.00005
+  55  Li    f 6     -0.00000  -0.00000
+  56  Li    f 7      0.00000  -0.00019
+  57  Li    f 1     -0.00796  -0.00000
+  58  Li    f 2     -0.00000   0.00000
+  59  Li    f 3     -0.00617  -0.00000
+  60  Li    f 4      0.00000   0.00000
+  61  Li    f 5     -0.00000   0.00038
+  62  Li    f 6      0.00000   0.00000
+  63  Li    f 7     -0.00000   0.00146
+  64  Li    g 1     -0.00000   0.00000
+  65  Li    g 2     -0.00000   0.00000
+  66  Li    g 3      0.00000  -0.00000
+  67  Li    g 4      0.00000  -0.00000
+  68  Li    g 5      0.00000  -0.00000
+  69  Li    g 6      0.00000  -0.00000
+  70  Li    g 7      0.00000  -0.00000
+  71  Li    g 8      0.00000   0.00000
+  72  Li    g 9     -0.00000  -0.00000
+  73  Li    g 1      0.00000  -0.00000
+  74  Li    g 2      0.00000   0.00000
+  75  Li    g 3     -0.00000  -0.00000
+  76  Li    g 4      0.00000  -0.00000
+  77  Li    g 5     -0.00000   0.00000
+  78  Li    g 6      0.00000  -0.00000
+  79  Li    g 7     -0.00000   0.00000
+  80  Li    g 8     -0.00000   0.00000
+  81  Li    g 9      0.00000   0.00000
+
+
+                        BETA  MOLECULAR ORBITAL COEFFICIENTS
+                         1         2         3         4         5
+ eigenvalues:         -1.802     0.004     0.012     0.012     0.014
+   1  Li    s        0.75243   0.05625  -0.00000   0.00000  -0.00000
+   2  Li    s        0.29877   0.08492  -0.00000   0.00000  -0.00000
+   3  Li    s       -0.04272  -0.09139   0.00000  -0.00000   0.00000
+   4  Li    s        0.05440   0.08320  -0.00000  -0.00000  -0.00000
+   5  Li    s       -0.03710  -0.41649   0.00000   0.00000   0.00000
+   6  Li    s        0.01725   0.48900  -0.00000  -0.00000  -0.00000
+   7  Li    s       -0.00458  -1.18243   0.00000  -0.00000   0.00000
+   8  Li    px      -0.00000   0.00000   0.02090  -0.00000  -0.00000
+   9  Li    py       0.00000  -0.00000  -0.00000   0.00000  -0.01418
+  10  Li    pz      -0.00000  -0.00000   0.00000   0.02090   0.00000
+  11  Li    px       0.00000  -0.00000  -0.02573   0.00000   0.00000
+  12  Li    py       0.00000   0.00000   0.00000  -0.00000   0.03840
+  13  Li    pz       0.00000   0.00000  -0.00000  -0.02573  -0.00000
+  14  Li    px      -0.00000   0.00000   0.15696  -0.00000  -0.00000
+  15  Li    py      -0.00000  -0.00000  -0.00000   0.00000  -0.15869
+  16  Li    pz      -0.00000  -0.00000   0.00000   0.15696   0.00000
+  17  Li    px       0.00000  -0.00000  -0.37739   0.00000   0.00000
+  18  Li    py      -0.00000   0.00000   0.00000  -0.00000   0.46606
+  19  Li    pz       0.00000  -0.00000  -0.00000  -0.37739  -0.00000
+  20  Li    px      -0.00000   0.00000   1.20861  -0.00000  -0.00000
+  21  Li    py       0.00000  -0.00000  -0.00000   0.00000  -1.26288
+  22  Li    pz      -0.00000  -0.00000   0.00000   1.20861   0.00000
+  23  Li    d 1     -0.00000   0.00000  -0.00000  -0.00000   0.00000
+  24  Li    d 2      0.00000  -0.00000  -0.00000   0.00000   0.00000
+  25  Li    d 3      0.00113  -0.00009   0.00000  -0.00000   0.00000
+  26  Li    d 4      0.00000  -0.00000  -0.00000  -0.00000   0.00000
+  27  Li    d 5      0.00195  -0.00016  -0.00000  -0.00000   0.00000
+  28  Li    d 1     -0.00000   0.00000   0.00000   0.00000   0.00000
+  29  Li    d 2      0.00000  -0.00000  -0.00000   0.00000  -0.00000
+  30  Li    d 3      0.00144  -0.00185   0.00000  -0.00000   0.00000
+  31  Li    d 4      0.00000  -0.00000   0.00000  -0.00000  -0.00000
+  32  Li    d 5      0.00249  -0.00320   0.00000  -0.00000   0.00000
+  33  Li    d 1      0.00000   0.00000  -0.00000  -0.00000   0.00000
+  34  Li    d 2     -0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  35  Li    d 3     -0.00046  -0.01356   0.00000  -0.00000   0.00000
+  36  Li    d 4     -0.00000  -0.00000  -0.00000  -0.00000   0.00000
+  37  Li    d 5     -0.00079  -0.02349   0.00000  -0.00000   0.00000
+  38  Li    d 1     -0.00000   0.00000  -0.00000  -0.00000  -0.00000
+  39  Li    d 2      0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  40  Li    d 3      0.00008  -0.02927  -0.00000   0.00000   0.00000
+  41  Li    d 4      0.00000  -0.00000   0.00000  -0.00000  -0.00000
+  42  Li    d 5      0.00013  -0.05070   0.00000  -0.00000   0.00000
+  43  Li    f 1      0.00000   0.00000   0.00000  -0.00000   0.00008
+  44  Li    f 2      0.00000  -0.00000  -0.00000   0.00000  -0.00000
+  45  Li    f 3      0.00000  -0.00000   0.00000  -0.00000   0.00006
+  46  Li    f 4     -0.00000  -0.00000  -0.00000  -0.00005  -0.00000
+  47  Li    f 5      0.00000  -0.00000  -0.00002   0.00000   0.00000
+  48  Li    f 6      0.00000   0.00000  -0.00000  -0.00006  -0.00000
+  49  Li    f 7      0.00000   0.00000  -0.00007   0.00000   0.00000
+  50  Li    f 1     -0.00000  -0.00000  -0.00000   0.00000  -0.00120
+  51  Li    f 2     -0.00000   0.00000   0.00000  -0.00000  -0.00000
+  52  Li    f 3      0.00000   0.00000  -0.00000   0.00000  -0.00093
+  53  Li    f 4     -0.00000   0.00000   0.00000   0.00129   0.00000
+  54  Li    f 5      0.00000   0.00000   0.00053  -0.00000  -0.00000
+  55  Li    f 6     -0.00000  -0.00000   0.00000   0.00166   0.00000
+  56  Li    f 7     -0.00000  -0.00000   0.00204  -0.00000  -0.00000
+  57  Li    f 1      0.00000   0.00000  -0.00000   0.00000  -0.01068
+  58  Li    f 2      0.00000   0.00000   0.00000  -0.00000  -0.00000
+  59  Li    f 3     -0.00000  -0.00000  -0.00000   0.00000  -0.00828
+  60  Li    f 4     -0.00000  -0.00000   0.00000   0.00785   0.00000
+  61  Li    f 5     -0.00000  -0.00000   0.00321  -0.00000  -0.00000
+  62  Li    f 6     -0.00000  -0.00000   0.00000   0.01014   0.00000
+  63  Li    f 7      0.00000   0.00000   0.01242  -0.00000  -0.00000
+  64  Li    g 1     -0.00000   0.00000   0.00000   0.00000   0.00000
+  65  Li    g 2      0.00000  -0.00000   0.00000   0.00000   0.00000
+  66  Li    g 3     -0.00000   0.00000  -0.00000  -0.00000  -0.00000
+  67  Li    g 4      0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  68  Li    g 5      0.00001  -0.00008  -0.00000  -0.00000   0.00000
+  69  Li    g 6      0.00000  -0.00000   0.00000   0.00000   0.00000
+  70  Li    g 7      0.00001  -0.00012   0.00000   0.00000   0.00000
+  71  Li    g 8      0.00000  -0.00000  -0.00000  -0.00000  -0.00000
+  72  Li    g 9      0.00001  -0.00016   0.00000   0.00000   0.00000
+  73  Li    g 1      0.00000   0.00000  -0.00000   0.00000  -0.00000
+  74  Li    g 2     -0.00000  -0.00000  -0.00000   0.00000  -0.00000
+  75  Li    g 3      0.00000   0.00000   0.00000  -0.00000   0.00000
+  76  Li    g 4     -0.00000  -0.00000   0.00000   0.00000   0.00000
+  77  Li    g 5     -0.00000  -0.00052  -0.00000  -0.00000  -0.00000
+  78  Li    g 6     -0.00000  -0.00000  -0.00000   0.00000   0.00000
+  79  Li    g 7     -0.00000  -0.00077  -0.00000   0.00000  -0.00000
+  80  Li    g 8     -0.00000  -0.00000  -0.00000   0.00000   0.00000
+  81  Li    g 9     -0.00000  -0.00102  -0.00000  -0.00000  -0.00000
+
+          Ground-State Mulliken Net Atomic Charges
+
+     Atom                 Charge (a.u.)    Spin (a.u.)
+  --------------------------------------------------------
+      1 Li                    0.000000       3.000000
+  --------------------------------------------------------
+  Sum of atomic charges =     0.000000
+  Sum of spin   charges =     3.000000
+
+ -----------------------------------------------------------------
+                    Cartesian Multipole Moments
+ -----------------------------------------------------------------
+    Charge (ESU x 10^10)
+                -0.0000
+    Dipole Moment (Debye)
+         X       0.0000      Y      -0.0000      Z       0.0000
+       Tot       0.0000
+    Quadrupole Moments (Debye-Ang)
+        XX      -6.5949     XY      -0.0000     YY     -12.7804
+        XZ       0.0000     YZ       0.0000     ZZ      -6.5949
+    Octopole Moments (Debye-Ang^2)
+       XXX       0.0000    XXY      -0.0000    XYY       0.0000
+       YYY       0.0000    XXZ       0.0000    XYZ      -0.0000
+       YYZ       0.0000    XZZ      -0.0000    YZZ      -0.0000
+       ZZZ       0.0000
+    Hexadecapole Moments (Debye-Ang^3)
+      XXXX     -16.3347   XXXY      -0.0000   XXYY     -10.2368
+      XYYY      -0.0000   YYYY     -45.4232   XXXZ       0.0000
+      XXYZ       0.0000   XYYZ       0.0000   YYYZ       0.0000
+      XXZZ      -5.4449   XYZZ      -0.0000   YYZZ     -10.2368
+      XZZZ       0.0000   YZZZ       0.0000   ZZZZ     -16.3347
+ -----------------------------------------------------------------
+
+ STANDARD THERMODYNAMIC QUANTITIES AT   298.15 K  AND     1.00 ATM
+
+   Translational Enthalpy:        0.889 kcal/mol
+   Rotational Enthalpy:           0.000 kcal/mol
+   Vibrational Enthalpy:          0.000 kcal/mol
+   gas constant (RT):             0.592 kcal/mol
+   Translational Entropy:        31.798  cal/mol.K
+   Rotational Entropy:            0.000  cal/mol.K
+   Vibrational Entropy:           0.000  cal/mol.K
+
+   Total Enthalpy:                1.481 kcal/mol
+   Total Entropy:                31.798  cal/mol.K
+
+ -----------------------------------------------------------------
+
+ Total job time:  4.36s(wall), 31.31s(cpu) 
+ Thu Oct  9 11:19:47 2025
+
+        *************************************************************
+        *                                                           *
+        *  Thank you very much for using Q-Chem.  Have a nice day.  *
+        *                                                           *
+        *************************************************************
+
+
