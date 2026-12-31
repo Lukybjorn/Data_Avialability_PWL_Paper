@@ -1,5 +1,5 @@
 $comment
-This is an LI Partial Charge calculation for Li (s=0.5 -> s=1.5)
+This is an LI/DCDFT spin migration calculation for Li case (s=0.5 -> s=1.5) (w is inherited in the density matrix)
 HF
 $end
 
