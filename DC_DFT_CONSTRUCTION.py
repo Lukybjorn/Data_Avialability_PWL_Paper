@@ -233,7 +233,7 @@ if __name__ == "__main__":
     P_B = P["Beta_density"]
 
     # diagnolize the density matrix
-    eigenvalue_A, eigenvector_A = eigh_order(P_A)
+    eigenvalue_A, eigenvector_A = eigh_order(P_A) # D and U matrices in the SI of the paper
     eigenvalue_B, eigenvector_B = eigh_order(P_B)
 
 
