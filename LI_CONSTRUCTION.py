@@ -226,7 +226,7 @@ if __name__ == "__main__":
     # Extract the overlap matrix
     S = extract_data(read_binary_file(S_file, "double"), "overlap")
 
-    # Extract the orbital energies from coeffitient files
+    # Extract the orbital energies from coefficient files
     C_1 = extract_data(read_binary_file(C_1_file, "double"), "coef")
     C_2 = extract_data(read_binary_file(C_2_file, "double"), "coef")
 
@@ -235,7 +235,7 @@ if __name__ == "__main__":
     eigenvalues_2_A = C_2["Alpha_eigen"]
     eigenvalues_2_B = C_2["Beta_eigen"]
 
-    # combine the orbital energies in order to insert to the coeffitient binary file
+    # combine the orbital energies in order to insert into the coefficient binary file
     energies_A = omega * eigenvalues_1_A + (1 - omega) * eigenvalues_2_A
     energies_B = omega * eigenvalues_1_B + (1 - omega) * eigenvalues_2_B
 
@@ -250,16 +250,16 @@ if __name__ == "__main__":
     P_2_B = P_2["Beta_density"]
 
 
-    # does linear combination of the density
+    # Build linear combination of the density
     P_A = omega * P_1_A + (1 - omega) * P_2_A
     P_B = omega * P_1_B + (1 - omega) * P_2_B
 
-    # diagnolize the density matrix
+    # diagonalize the density matrix
     eigenvalue_A, eigenvector_A = eigh_order(P_A)
     eigenvalue_B, eigenvector_B = eigh_order(P_B)
 
 
-    # create new coef matrix for qchem calculation
+    # Create new coef matrix for qchem calculation
     C_A = eigenvector_A @ np.diag(abs(eigenvalue_A))**0.5
     C_B = eigenvector_B @ np.diag(abs(eigenvalue_B))**0.5
     print("eigenvector_A")
@@ -271,11 +271,11 @@ if __name__ == "__main__":
     print("eigenvalues B")
     print(abs(eigenvalue_B)**0.5)
 
-    # calculates the density matrix from the calculated coef matrix
+    # Calculates the density matrix from the calculated coef matrix
     P_A_calculated = C_A @ C_A.T
     P_B_calculated = C_B @ C_B.T
 
-    # Print density matrix from linear combination of density matrix
+    # Print density matrix from linear combination of density matrices
     print(f"{rho}{omega_str}({alpha}) = {omega_str}{rho}{one}({alpha}) + (1 - {omega_str}){rho}{two}({alpha})")
     matPrint(P_A, f"{rho}{omega_str}({alpha})")
     tracePrint(P_A, S, f"{rho}{omega_str}({alpha})", "S")
@@ -284,7 +284,7 @@ if __name__ == "__main__":
     matPrint(P_B, f"{rho}{omega_str}({beta})")
     tracePrint(P_B, S, f"{rho}{omega_str}({beta})", "S")
 
-    # Print density matrix from calculeted coeffitient matrix
+    # Print density matrix from calculated coefficient matrix
     print(f"{rho}'({alpha}) = C{alpha}C{alpha}.T")
     matPrint(P_A_calculated, f"{rho}'({alpha})")
     tracePrint(P_A_calculated, S, f"{rho}'({alpha})", "S")
@@ -293,15 +293,15 @@ if __name__ == "__main__":
     matPrint(P_B_calculated, f"{rho}'({beta})")
     tracePrint(P_B_calculated, S, f"{rho}'({beta})", "S")
 
-    # print calculated coef matrix for qchem calculation
+    # Print calculated coef matrix for qchem calculation
     matPrint(C_A, f"C{alpha}")
     matPrint(C_B, f"C{beta}")
 
 
-    # write coef matrix to coef matrix file
+    # Write coef matrix to coef matrix file
     values = insert_data({"Alpha_coef": C_A, "Beta_coef": C_B, "Alpha_eigen": energies_A, "Beta_eigen": energies_B}, "coef")
     write_binary_file("output_file_coef", values)
 
-    # write density matrix to density matrix file
+    # Write density matrix to density matrix file
     density_values = insert_data({"Alpha_density": P_A, "Beta_density": P_B}, "density")
     write_binary_file("output_file_density", density_values)
