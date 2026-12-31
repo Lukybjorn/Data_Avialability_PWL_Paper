@@ -111,7 +111,7 @@
 User input:
 --------------------------------------------------------------
 $comment
-This is a LCDM Partial Charge calculation for Li (s=0.5 -> s=1.5)
+Internal stability check for Li (s=1.5) to obtain the endpoint density needed for the LI construction; read S=0.5 guess. 
 HF
 $end
 
@@ -144,7 +144,7 @@ SCF_PRINT               1
 SCF_FINAL_PRINT         3
 PRINT_ORBITALS          true
 PRINT_GENERAL_BASIS     true
-ORBITAL_ENERGY_PREC     2 !for orbital energy up to 10 digit of precision
+ORBITAL_ENERGY_PREC     2 ! for orbital energy up to 10 digits of precision
 
 $end
 
