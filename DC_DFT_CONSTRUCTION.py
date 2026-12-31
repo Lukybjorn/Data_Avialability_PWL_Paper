@@ -219,7 +219,7 @@ if __name__ == "__main__":
     # Extract the overlap matrix
     S = extract_data(read_binary_file(S_file, "double"), "overlap")
 
-    # Extract the orbital energies from coeffitient files
+    # Extract the orbital energies from coefficient files
     C = extract_data(read_binary_file(C_file, "double"), "coef")
 
     energies_A = C["Alpha_eigen"]
@@ -253,14 +253,14 @@ if __name__ == "__main__":
     P_A_calculated = C_A @ C_A.T
     P_B_calculated = C_B @ C_B.T
 
-    # Print density matrix from linear combination of density matrix
+    # Print density matrix from linear combination of density matrices
     matPrint(P_A, f"{rho}({alpha}) original")
     tracePrint(P_A, S, f"{rho}({alpha}) original", "S")
 
     matPrint(P_B, f"{rho}({beta}) original")
     tracePrint(P_B, S, f"{rho}({beta}) original", "S")
 
-    # Print density matrix from calculeted coeffitient matrix
+    # Print density matrix from calculated coefficient matrix
     print(f"{rho}'({alpha}) = C{alpha}C{alpha}.T")
     matPrint(P_A_calculated, f"{rho}'({alpha}) calculated")
     tracePrint(P_A_calculated, S, f"{rho}'({alpha}) calculated", "S")
