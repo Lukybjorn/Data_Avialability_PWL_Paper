@@ -1,34 +1,38 @@
 # Fractional Occupation Calculations (SCF)
-Fractional occupation calculations are standard procedures in many quantum calculations softwares, such as NWCHEM or PySCF. Our implementation of fractional occupation will be part of a future version of Q-Chem.
+Self-consistent field (SCF) calculations with fractional orbital occupations are supported by several quantum chemistry software packages, including NWChem and PySCF. Our implementation of fractional occupation calculations will be included in a future release of Q-Chem.
 
-An instruction on how to preform fractional occupation with the open-source NWCHEM software can be seen in the following [link](https://nwchemgit.github.io/Density-Functional-Theory-for-Molecules.html#fon-calculations-with-fractional-numbers-of-electrons). And a minimal example script with PySCF is shown in FON_EXAMPLE_PYSCF.py with the output in FON_EXAMPLE_PYSCF.out.
+Instructions for performing fractional occupation calculations using the open-source NWChem software are available in the NWChem documentation. [link](https://nwchemgit.github.io/Density-Functional-Theory-for-Molecules.html#fon-calculations-with-fractional-numbers-of-electrons). 
 
-An example input and output of the Q-Chem is given in FON_EXAMPLE_QCHEM.in and FON_EXAMPLE_QCHEM.out For the Li nondegenerate case in HF where half an electron transitioned from 1s $\beta$ to 2P $\alpha$,  And example script with PySCF is shown in FON_EXAMPLE_PYSCF.py with the output in FON_EXAMPLE_PYSCF.out. for the same example 
+To illustrate the computational procedure, we provide an example of a Hartree–Fock (HF) calculation for the nondegenerate spin-migration ensemble of the Li atom, in which half an electron is transferred from the 1s $\beta$ orbital to the 2p $\alpha$ orbital.
+
+The corresponding Q-Chem input and output files are provided in FON_EXAMPLE_QCHEM.in and FON_EXAMPLE_QCHEM.out, respectively. To facilitate independent reproduction using open-source software, a minimal PySCF script for the same calculation and its corresponding output are provided in FON_EXAMPLE_PYSCF.py and FON_EXAMPLE_PYSCF.out, respectively.
 
 # Linear Interpolation (LI) construction
-The LI construction script is given in LI_CONSTRUCTION.py script. The script takes as an input 3 types of Q-CHEM scratch binary files:
+The procedure for constructing linearly interpolated (LI) densities is implemented in the Python script LI_CONSTRUCTION.py. The script takes as input three types of Q-Chem binary scratch files:
 1. Coefficient matrix (C) - named '53.0'
 2. Sensity matrix (P) - named '54.0'
 3. Overlap matrix (S) - named '340.0'.
-In addition, it takes an omega value for the ensemble weight.
 
-The script writes 2 different files: "output_file_coef" and "output_file_density". The "output_file_coef" is the input Q-Chem needs to perform the calculation.
+The script also requires the ensemble weight $\omega$.
 
-An example input file which reads the coefficient file is given in LI_EXAMPLE_QCHEM.in, which follows the charge-multiplicity distinctions noted in the SI of the [paper](LINK WHEN ACCEPTED).
+The script generates two output files: output_file_coef, containing the coefficient matrix, and output_file_density, containing the linearly interpolated density matrix. The coefficient matrix file is used as input for the subsequent energy evaluation in Q-Chem.
 
-An example usage for a specific $\omega$
-1. Calculate the first edge point and obtain C_1, P_1 and S
-2. Calculate the second edge point and obtain C_2 and P_2 (The overlap matrix is identical because the geometry must be identical)
-3. Generate "output_file_coef" and "output_file_density" by running the script and save them in SCR_DIRECTORY; the coefficient matrix file must have the name 53.0 for the following Q-chem read.
+An example Q-Chem input file that reads the generated coefficient matrix is provided in LI_EXAMPLE_QCHEM.in. The orbitals are read directly from the generated coefficient matrix, and the total energy and its individual components are evaluated without further orbital optimization. The charge and multiplicity specifications follow the conventions described in the Supporting Information of the manuscript. [paper](LINK WHEN ACCEPTED).
+
+$ Example workflow for a given ensemble weight $\omega$
+1. Perform the calculation for the first ensemble endpoint and obtain the corresponding coefficient matrix (C_1), density matrix (P_1), and overlap matrix (S).
+2. Perform the calculation for the second ensemble endpoint and obtain the corresponding coefficient matrix (C_2) and density matrix (P_2). Both endpoint calculations must use the same molecular geometry and basis set,         ensuring that the overlap matrix is identical.
+3. Generate the LI coefficient and density matrices by running:
     ```bash
     $ python LI_CONSTRUCTION.py C_1 C_2 P_1 P_2 S omega
+    Copy the generated coefficient matrix to the Q-Chem scratch directory under the filename 53.0:
     $ cp output_file_coef SCR_DIRECTORY/53.0
     ```
-4. Perform the LI calculation in qchem by running:
+4. Perform the non-self-consistent LI energy evaluation using the generated coefficient matrix by running:
     ```bash
     $ qchem -save "LI_EXAMPLE_QCHEM.in" "LI_EXAMPLE_QCHEM.out" SCR_DIRECTORY
     ```
-An example output is shown in LI_EXAMPLE_QCHEM.out for omega=0.5 with the two edge-points in EP_1.* and EP_2.* (EP_2 reads EP_1 output as an initial guess).
+An example calculation for ω = 0.5 is provided in LI_EXAMPLE_QCHEM.out. The corresponding endpoint files are provided as EP_1.* and EP_2.*. The second endpoint calculation uses the orbitals from the first endpoint calculation as an initial guess.
 
 # DC-DFT Calculations
 DC-DFT calculations use the same input file as the LI construction, where the input coefficient matrix is achieved by:
