@@ -10,8 +10,8 @@ The corresponding Q-Chem input and output files are provided in FON_EXAMPLE_QCHE
 # Linear Interpolation (LI) construction
 The procedure for constructing linearly interpolated (LI) densities is implemented in the Python script LI_CONSTRUCTION.py. The script takes as input three types of Q-Chem binary scratch files:
 1. Coefficient matrix (C) - named '53.0'
-2. Sensity matrix (P) - named '54.0'
-3. Overlap matrix (S) - named '340.0'.
+2. Density matrix (P) - named '54.0'
+3. Overlap matrix (S) - named '320.0'.
 
 The script also requires the ensemble weight $\omega$.
 
@@ -25,23 +25,28 @@ $ Example workflow for a given ensemble weight $\omega$
 3. Generate the LI coefficient and density matrices by running:
     ```bash
     $ python LI_CONSTRUCTION.py C_1 C_2 P_1 P_2 S omega
-    Copy the generated coefficient matrix to the Q-Chem scratch directory under the filename 53.0:
-    $ cp output_file_coef SCR_DIRECTORY/53.0
     ```
-4. Perform the non-self-consistent LI energy evaluation using the generated coefficient matrix by running:
+    Copy the generated coefficient matrix to the Q-Chem scratch directory under the filename 53.0:
+   ```bash
+   $ cp output_file_coef SCR_DIRECTORY/53.0
+    ```
+5. Perform the non-self-consistent LI energy evaluation using the generated coefficient matrix by running:
     ```bash
     $ qchem -save "LI_EXAMPLE_QCHEM.in" "LI_EXAMPLE_QCHEM.out" SCR_DIRECTORY
     ```
 An example calculation for ω = 0.5 is provided in LI_EXAMPLE_QCHEM.out. The corresponding endpoint files are provided as EP_1.* and EP_2.*. The second endpoint calculation uses the orbitals from the first endpoint calculation as an initial guess.
 
 # DC-DFT Calculations
-DC-DFT calculations use the same input file as the LI construction, where the input coefficient matrix is achieved by:
+Density-corrected DFT (DC-DFT) calculations use the same Q-Chem input file as the LI energy evaluation (LI_EXAMPLE_QCHEM.in), but with a coefficient matrix constructed from the fractional-occupation HF calculation.
+
+The coefficient matrix is generated using the provided Python script DC_DFT_CONSTRUCTION.py, which takes as input the HF coefficient matrix (C_FON_HF), the HF density matrix (P_FON_HF), and the overlap matrix (S):
 ```bash
 $ python DC_DFT_CONSTRUCTION.py C_FON_HF P_FON_HF S
 $ cp output_file_coef SCR_DIRECTORY/53.0
 ```
-DC_DFT_CONSTRUCTION.py is also given.
+As in the LI procedure, the orbitals are read directly from the generated coefficient matrix, and the total energy and its individual components are evaluated non-self-consistently, without further orbital optimization.
+The Python script DC_DFT_CONSTRUCTION.py is also provided.
 
 
-# Energy values of the end-points of all relevant calculations
-For all the system presented in the manuscript we supply energy values for the end-points in the directory "Energy_Values".
+#Endpoint Energy Values
+The energy values at the ensemble endpoints for all systems investigated in the manuscript are provided in the Energy_Values directory.
