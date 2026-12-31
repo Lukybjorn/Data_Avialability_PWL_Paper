@@ -111,7 +111,7 @@
 User input:
 --------------------------------------------------------------
 $comment
-This is a LCDM Partial Charge calculation for Li (s=0.5 -> s=1.5)
+Internal stability check for Li (s=0.5) that provides the density of the endpoint needed for the LI construction  
 HF
 $end
 
