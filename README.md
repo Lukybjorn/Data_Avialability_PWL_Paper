@@ -48,5 +48,5 @@ As in the LI procedure, the orbitals are read directly from the generated coeffi
 The Python script DC_DFT_CONSTRUCTION.py is also provided.
 
 
-#Endpoint Energy Values
+# Endpoint Energy Values
 The energy values at the ensemble endpoints for all systems investigated in the manuscript are provided in the Energy_Values directory.
