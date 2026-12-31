@@ -1,5 +1,5 @@
 $comment
-This is a Spin migration calculation for Li (s=0.5 -> s=1.5)
+This is a Spin migration calculation for Li (s=0.5 -> s=1.5) with w=0.5
 HF
 $end
 
